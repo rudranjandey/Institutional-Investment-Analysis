@@ -12,6 +12,4 @@ To analyze the impact of Foreign Institutional Investors (FIIs) and Domestic Ins
 - Observed the stabilizing role of DIIs during periods of high FII sell-offs.
 - Mapped trends to explain short-term market corrections.
 
-### 📂 Repository Contents
-- Analysis Report [PDF]
-- Market Data Tables [Excel]
+
